@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Рівень 1 і 2: Дати"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etDateInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введіть дату (ДД/ММ/РРРР)"
+            android:inputType="date" />
+
+        <Button
+            android:id="@+id/btnAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Скільки років?" />
+
+        <Button
+            android:id="@+id/btnSeconds"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Секунди з 366 р. до н.е." />
+
+        <TextView
+            android:id="@+id/tvDateResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:textSize="16sp"
+            android:textColor="#D32F2F"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Рівень 3: Камінь, ножиці, папір"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnRock"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Камінь" />
+
+            <Button
+                android:id="@+id/btnScissors"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Ножиці" />
+
+            <Button
+                android:id="@+id/btnPaper"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Папір" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvGameResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:textSize="16sp"
+            android:textColor="#388E3C"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Рівень 4: Прості числа"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etPrimeIndex"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введіть номер (наприклад, 5)"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/btnFindPrime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Знайти просте число" />
+
+        <TextView
+            android:id="@+id/tvPrimeResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:textSize="16sp"
+            android:textColor="#1976D2"/>
+
+    </LinearLayout>
+</ScrollView>
